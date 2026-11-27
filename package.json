@@ -1,0 +1,13 @@
+{
+  "name": "whisperlink",
+  "version": "1.0.0",
+  "description": "Self-hosted E2EE messenger with voice/video calls and screen sharing",
+  "type": "module",
+  "main": "server/server.mjs",
+  "scripts": {
+    "start": "node server/server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
